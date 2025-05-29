@@ -1,3 +1,4 @@
+https://oneclick-cloud.com/en/blog/trends/docker/
 
 
 
@@ -5,12 +6,14 @@
 Docker is een software die gemaakt is voor systeembeheerders en ontwikkelaars. Deze software kan vooral nuttig zijn voor toepassingen zoals serverdiensten en commandline-tools. Docker maakt gebruik van containertechnologie.
 
 **Waarom Docker?**
+
 -Gaat zuinig om met RAM-Geheugen 
 -Docker-containers beïnvloeden elkaar/host niet
 -Makkelijk te verplaatsen
 -Opruimen is vlot
 
 **Historie van Docker**
+
 Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
 
 De eerste stappen:
