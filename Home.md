@@ -21,5 +21,6 @@ De eerste stappen:
 2013 -> DotCloud wordt Docker en focust zich volledig op de creatie van Docker.
 
 **Huidige Toepassingen**
+
 Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implenteren.
 
