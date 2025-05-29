@@ -27,3 +27,9 @@ De eerste stappen:
 
 Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implementeren.
 
+**Hoe Docker downloaden?**
+![](file:///C:/Users/bruno/OneDrive/Afbeeldingen/Screenshots/Docker%20installatie/Schermafbeelding%202025-05-29%20204931.png)
+![](file:///C:/Users/bruno/OneDrive/Afbeeldingen/Screenshots/Docker%20installatie/Schermafbeelding%202025-05-29%20210207.png)
+![](file:///C:/Users/bruno/OneDrive/Afbeeldingen/Screenshots/Docker%20installatie/Schermafbeelding%202025-05-29%20210526.png)
+![](file:///C:/Users/bruno/OneDrive/Afbeeldingen/Screenshots/Docker%20installatie/Schermafbeelding%202025-05-29%20210549.png)
+
