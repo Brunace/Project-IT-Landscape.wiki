@@ -3,7 +3,7 @@
 
 
 
-Docker is een software die gemaakt is voor systeembeheerders en ontwikkelaars. Deze software kan vooral nuttig zijn voor toepassingen zoals serverdiensten en commandline-tools. Docker maakt gebruik van containertechnologie.
+**Docker** is een software die gemaakt is voor systeembeheerders en ontwikkelaars. Deze software kan vooral nuttig zijn voor toepassingen zoals serverdiensten en commandline-tools. Docker maakt gebruik van containertechnologie.
 
 **Waarom Docker?**
 
