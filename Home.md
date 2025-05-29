@@ -17,13 +17,13 @@
 Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
 
 De eerste stappen:
-2010 -> dotCloud inc wordt opgericht, een met als doel een Platform as a Service te ontikkelen.
+2010 -> dotCloud inc wordt opgericht, een met als doel een Platform as a Service te ontwikkelen.
 
-2011 -> DotCloud, later Docker, lanceert het platform voor het implenteren van applicaties.
+2011 -> DotCloud, later Docker, lanceert het platform voor het implementeren van applicaties.
 
 2013 -> DotCloud wordt Docker en focust zich volledig op de creatie van Docker.
 
 **Huidige Toepassingen**
 
-Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implenteren.
+Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implementeren.
 
