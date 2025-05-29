@@ -1,1 +1,25 @@
-Welcome to the Project-IT-Landscape wiki!
+
+
+
+
+Docker is een software die gemaakt is voor systeembeheerders en ontwikkelaars. Deze software kan vooral nuttig zijn voor toepassingen zoals serverdiensten en commandline-tools. Docker maakt gebruik van containertechnologie.
+
+**Waarom Docker?**
+-Gaat zuinig om met RAM-Geheugen 
+-Docker-containers beïnvloeden elkaar/host niet
+-Makkelijk te verplaatsen
+-Opruimen is vlot
+
+**Historie van Docker**
+Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
+
+De eerste stappen:
+2010 -> dotCloud inc wordt opgericht, een met als doel een Platform as a Service te ontikkelen.
+
+2011 -> DotCloud, later Docker, lanceert het platform voor het implenteren van applicaties.
+
+2013 -> DotCloud wordt Docker en focust zich volledig op de creatie van Docker.
+
+**Huidige Toepassingen**
+Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implenteren.
+
