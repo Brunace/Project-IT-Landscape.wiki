@@ -1,4 +1,4 @@
-https://oneclick-cloud.com/en/blog/trends/docker/
+![](https://oneclick-cloud.com/wp-content/uploads/2023/08/Bigstock_-139961875-Docker-Emblem.-A-Blue-Whale-With-Several-Containers.-e1574090673987-1.jpg)
 
 
 
