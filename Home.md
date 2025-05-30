@@ -73,7 +73,7 @@ docker help -> toont alle commandos die je kan uitvoeren
 
 DockerFiles zijn tekstbestanden die een lijst van instructies bevat die Docker dan volgt bij het maken van de containerbestand. Deze instructies bestaan uit sleutelwoorden die een specifieke actie uitvoeren. Docker ondersteunt 15 van deze instructies (bijvoorbeeld FROM, COPY, ADD, ...)
 
-Hier zie je een Dockerfile dat ik gemaakt heb: 
+Hier zie je een Dockerfile dat ik gemaakt heb (FROM alpine gebruikt een Linux als basis en CMD voert de echo "Hello world" uit): 
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230504.png)
 
 Wanneer ik dit uitvoer zegt het 'Hello world'
