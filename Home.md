@@ -76,7 +76,7 @@ DockerFiles zijn tekstbestanden die een lijst van instructies bevat die Docker d
 Hier zie je een Dockerfile dat ik gemaakt heb: 
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230504.png)
 
-Wanneer ik dit uitvoer geef zegt het 'Hello world'
+Wanneer ik dit uitvoer zegt het 'Hello world'
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230755.png)
 
 
