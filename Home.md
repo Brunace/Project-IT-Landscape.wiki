@@ -49,3 +49,17 @@ Daarna klik je op deze link 'http://localhost/' en zou je als alles goed is gega
 
 **Basiscommandos voor Docker**
 
+docker ps -> Dit commando laat je actieve dockercontainers zien.
+
+docker logs <container_id> -> toont de uitvoer van de container.
+
+docker start <container_id> -> start de container
+
+docker stop <container_id> -> stop de container
+
+docker rm <container_id> -> verwijdert de container (kan enkel bij een gestopte container)
+
+docker help -> toont alle commandos die je kan uitvoeren
+
+
+
