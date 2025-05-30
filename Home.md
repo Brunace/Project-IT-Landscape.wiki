@@ -7,10 +7,10 @@
 
 **Waarom Docker?**
 
-* -Gaat zuinig om met RAM-Geheugen 
-* -Docker-containers beïnvloeden elkaar/host niet
-* -Makkelijk te verplaatsen
-* -Opruimen is vlot
+* Gaat zuinig om met RAM-Geheugen 
+* Docker-containers beïnvloeden elkaar/host niet
+* Makkelijk te verplaatsen
+* Opruimen is vlot
 
 **Historie van Docker**
 
@@ -45,4 +45,7 @@ Om te kijken of Docker werkt voeren we dit commando in in je terminal '**docker 
 Daarna klik je op deze link 'http://localhost/' en zou je als alles goed is gegaan op dit scherm moeten komen en is de installatie geslaagd.
 
 ![](https://private-user-images.githubusercontent.com/190081960/448970844-1c65d7c8-1491-4430-914a-7159ab755f37.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDg1NDY2NDEsIm5iZiI6MTc0ODU0NjM0MSwicGF0aCI6Ii8xOTAwODE5NjAvNDQ4OTcwODQ0LTFjNjVkN2M4LTE0OTEtNDQzMC05MTRhLTcxNTlhYjc1NWYzNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUyOVQxOTE5MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zM2Y4ZmVmMmViOTc5ZDA4MTQ3Y2VjOGEzOTViODY0NWIyNmU3ZGNmODQzMjk3MmJmOGFlMWQ4Nzk0ZTkyY2Y4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9SqJzBT-_0SNSvaq66yaJZsPevY-WmmP8q3-bdZR2n0)
+
+
+**Basiscommandos voor Docker**
 
