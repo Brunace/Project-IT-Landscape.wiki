@@ -26,7 +26,7 @@ De eerste stappen:
 
 **Huidige Toepassingen**
 
-Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implementeren.
+Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implementeren. (Een container is een draagbare en uitvoerbare eenheid. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is een applicatie uit te voeren.)
 
 **Hoe Docker downloaden?**
 
