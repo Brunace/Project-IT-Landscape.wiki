@@ -7,16 +7,17 @@
 
 **Waarom Docker?**
 
--Gaat zuinig om met RAM-Geheugen 
--Docker-containers beïnvloeden elkaar/host niet
--Makkelijk te verplaatsen
--Opruimen is vlot
+* -Gaat zuinig om met RAM-Geheugen 
+* -Docker-containers beïnvloeden elkaar/host niet
+* -Makkelijk te verplaatsen
+* -Opruimen is vlot
 
 **Historie van Docker**
 
 Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
 
 De eerste stappen:
+
 2010 -> dotCloud inc wordt opgericht, een met als doel een Platform as a Service te ontwikkelen.
 
 2011 -> DotCloud, later Docker, lanceert het platform voor het implementeren van applicaties.
