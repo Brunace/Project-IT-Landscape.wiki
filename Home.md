@@ -79,6 +79,21 @@ Hier zie je een Dockerfile dat ik gemaakt heb:
 Wanneer ik dit uitvoer zegt het 'Hello world'
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230755.png)
 
+**Docker Compose**
+
+Docker Compose is een tool voor het definiëren en uitvoeren van multi-containerapplicaties. Compose vereenvoudigt de controle over heel uw applicatiestack wat ervoor zorgt dat je het makkelijker kan beheren.
+
+enkele voordelen van Docker Compose zijn:
+* vereenvoudigde controle
+* efficiënte samenwerking
+* snelle applicatieontwikkeling
+* overdraagbaarheid tussen omgevingen
+* uitgebreide community en ondersteuning
+
+Hier is een voorbeeld van een Docker Compose:
+
+met dit yml bestand start Docker een webserver (Nginx in dit geval) die de website weergeeft vanaf een map op mijn laptop. Alles wat in de submap zit bij het yml bestand verschijnt nu op je localhost.
+
 
 
 
