@@ -20,6 +20,19 @@ Eerst maak je een nieuwe map aan met een docker-compose.yml bestand (zie docker 
 
 Daarna voer je deze command uit in je terminal die je opent uit de map:
 "Docker-compuse up -d". Daarna staat de website normaal op deze link: "http://localhost:8080".
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20235520.png)
+
+
+
+# Hoe maak je een Wordpress website?
+
+Als eerste moet je kiezen wel patroon je wilt in dit geval heb ik gekozen voor een blog. Daarna kan je links zelf elementen kiezen die je op je site wil hebben 
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20234455.png)
+
+Ook heb ik met behulp van de ingebouwde AI van Wordpress een foto toegevoegd op mijn site.
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20235001.png)
+
+
 
 
 
