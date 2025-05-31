@@ -14,6 +14,13 @@ Ook zijn er verschillende editors in Wordpress zoals:
 * Third-Party Editors -> Business of Commerce abonnnement verreist
 * Offline Editors -> Apps waarmee je content kunt schrijven voor je Wordpress site
 
+Hier zijn enkele grote websites die gebruik hebben gemaakt van Wordpress:
+* Sony Music
+* Vogue
+* Snoop Dogg
+* Microsoft News
+* ....
+
 # Hoe Wordpress opstarten met Docker?
 Eerst maak je een nieuwe map aan met een docker-compose.yml bestand (zie docker wiki pagina) en daar zet je deze code in:
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20235719.png)
