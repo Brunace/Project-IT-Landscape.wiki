@@ -1,3 +1,4 @@
 ## Navigatie 
 
-[Docker](Docker-wiki)
+-[Docker](Docker-wiki)
+ -[Wat is Docker?](Wat-is-Docker?)
