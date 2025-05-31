@@ -91,8 +91,10 @@ enkele voordelen van Docker Compose zijn:
 * uitgebreide community en ondersteuning
 
 Hier is een voorbeeld van een Docker Compose:
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20000721.png)
 
 met dit yml bestand start Docker een webserver (Nginx in dit geval) die de website weergeeft vanaf een map op mijn laptop. Alles wat in de submap zit bij het yml bestand verschijnt nu op je localhost.
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20000759.png)
 
 
 
