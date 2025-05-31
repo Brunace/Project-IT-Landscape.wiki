@@ -18,7 +18,7 @@ Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Ka
 
 De eerste stappen:
 
-2010 -> dotCloud inc wordt opgericht, een met als doel een Platform as a Service te ontwikkelen.
+2010 -> dotCloud inc wordt opgericht, met als doel een Platform as a Service te ontwikkelen.
 
 2011 -> DotCloud, later Docker, lanceert het platform voor het implementeren van applicaties.
 
@@ -30,7 +30,7 @@ Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van appl
 
 **Hoe Docker downloaden?**
 
-Als eerste surf je naar deze website https://www.docker.com/products/docker-desktop/ en klik je op '**Download Docker Desktop**' en kies je de installatie voor u device.
+Als eerste surf je naar deze website https://www.docker.com/products/docker-desktop/ en klik je op '**Download Docker Desktop**' en kies je de installatie voor jouw device.
 
 ![](https://private-user-images.githubusercontent.com/190081960/448970833-1d85e0d7-60dd-44bc-af06-3edd3700262f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDg1NDY2NDEsIm5iZiI6MTc0ODU0NjM0MSwicGF0aCI6Ii8xOTAwODE5NjAvNDQ4OTcwODMzLTFkODVlMGQ3LTYwZGQtNDRiYy1hZjA2LTNlZGQzNzAwMjYyZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUyOVQxOTE5MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mOWMyMmUxNTU5MTYwMTY0OTBhMDI1NTZkOGMzNTk5YTk3M2VjMWFkNDFlODgwOTM5MTIyMTBlN2NiNWM1OTA2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.nfGXuktLJYQKqhDFx4G6QLvW1eqdP3pK_w-yJvDxcMc)
 
