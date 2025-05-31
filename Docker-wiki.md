@@ -1,18 +1,18 @@
 ![](https://oneclick-cloud.com/wp-content/uploads/2023/08/Bigstock_-139961875-Docker-Emblem.-A-Blue-Whale-With-Several-Containers.-e1574090673987-1.jpg)
 
 
-# **Docker**
+# **1. Docker**
 
 **Docker** is een software die gemaakt is voor systeembeheerders en ontwikkelaars. Deze software kan vooral nuttig zijn voor toepassingen zoals serverdiensten en commandline-tools. Docker maakt gebruik van containertechnologie.
 
-# **Waarom Docker?**
+## **1.1 Waarom Docker?**
 
 * Gaat zuinig om met RAM-Geheugen 
 * Docker-containers beïnvloeden elkaar/host niet
 * Makkelijk te verplaatsen
 * Opruimen is vlot
 
-# **Historie van Docker**
+## **1.2 Historie van Docker**
 
 Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
 
@@ -24,11 +24,11 @@ Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Ka
 
 2013 -> DotCloud wordt Docker en focust zich volledig op de creatie van Docker.
 
-# **Huidige Toepassingen**
+## **1.3 Huidige Toepassingen**
 
 Docker wordt vooral gebruikt voor het verpakken, versturen en uitvoeren van applicaties in containers. Dit maakt de applicaties draagbaar en eenvoudig te implementeren. (Een container is een draagbare en uitvoerbare eenheid. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is een applicatie uit te voeren.)
 
-## **Hoe Docker downloaden?**
+# **2. Hoe Docker downloaden?**
 
 Als eerste surf je naar deze website https://www.docker.com/products/docker-desktop/ en klik je op '**Download Docker Desktop**' en kies je de installatie voor jouw device.
 
@@ -47,7 +47,7 @@ Daarna klik je op deze link 'http://localhost/' en zou je als alles goed is gega
 ![](https://private-user-images.githubusercontent.com/190081960/448970844-1c65d7c8-1491-4430-914a-7159ab755f37.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDg1NDY2NDEsIm5iZiI6MTc0ODU0NjM0MSwicGF0aCI6Ii8xOTAwODE5NjAvNDQ4OTcwODQ0LTFjNjVkN2M4LTE0OTEtNDQzMC05MTRhLTcxNTlhYjc1NWYzNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUyOVQxOTE5MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zM2Y4ZmVmMmViOTc5ZDA4MTQ3Y2VjOGEzOTViODY0NWIyNmU3ZGNmODQzMjk3MmJmOGFlMWQ4Nzk0ZTkyY2Y4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9SqJzBT-_0SNSvaq66yaJZsPevY-WmmP8q3-bdZR2n0)
 
 
-### **Basiscommandos voor Docker**
+# **3. Basiscommandos voor Docker**
 
 docker ps -> Dit commando laat je actieve dockercontainers zien.
 ![](https://private-user-images.githubusercontent.com/190081960/449308289-6f4ea978-4976-4a00-aaee-c86bf0359a5b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDg2MjE2MjUsIm5iZiI6MTc0ODYyMTMyNSwicGF0aCI6Ii8xOTAwODE5NjAvNDQ5MzA4Mjg5LTZmNGVhOTc4LTQ5NzYtNGEwMC1hYWVlLWM4NmJmMDM1OWE1Yi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTMwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUzMFQxNjA4NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZDIyODUwODQ0Y2Q1YTliMjVjY2NhMjI1OGU0NWNmODBkYjE4NzI2NjgzODgzYzI5YWMyZTA2NWVjZmZiMDhjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.LPvzt1A3FHYsTr6FIoLV3t68UnAUpqKx9p_rILTWnOg)
@@ -69,7 +69,7 @@ docker help -> toont alle commandos die je kan uitvoeren
 
 ![](https://private-user-images.githubusercontent.com/190081960/449308302-7fada769-1c9b-489e-bee3-d4da9e3ac9e2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDg2MjE2MjUsIm5iZiI6MTc0ODYyMTMyNSwicGF0aCI6Ii8xOTAwODE5NjAvNDQ5MzA4MzAyLTdmYWRhNzY5LTFjOWItNDg5ZS1iZWUzLWQ0ZGE5ZTNhYzllMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNTMwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDUzMFQxNjA4NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZWNmZDYyMzcwOGFiNTBhYjI0YTRkMTQ0OTZiNDg0N2NkYjYyYmM2MmNjZmY5ZThiNzA1NzQzODBkYjhlY2E3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.ULNgL81hdRbbLId1XZwhyk8Hyospnsu1SKC_B4P87_Y)
 
-#### **Dockerfile**
+# **4. Dockerfile**
 
 DockerFiles zijn tekstbestanden die een lijst van instructies bevat die Docker dan volgt bij het maken van de containerbestand. Deze instructies bestaan uit sleutelwoorden die een specifieke actie uitvoeren. Docker ondersteunt 15 van deze instructies (bijvoorbeeld FROM, COPY, ADD, ...)
 
@@ -79,11 +79,11 @@ Hier zie je een Dockerfile dat ik gemaakt heb (FROM alpine gebruikt een Linux al
 Wanneer ik dit uitvoer zegt het 'Hello world'
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230755.png)
 
-##### **Docker Compose**
+# **4. Docker Compose**
 
-Docker Compose is een tool voor het definiëren en uitvoeren van multi-containerapplicaties. Compose vereenvoudigt de controle over heel uw applicatiestack wat ervoor zorgt dat je het makkelijker kan beheren.
+**Docker Compose** is een tool voor het definiëren en uitvoeren van multi-containerapplicaties. Compose vereenvoudigt de controle over heel uw applicatiestack wat ervoor zorgt dat je het makkelijker kan beheren.
 
-enkele voordelen van Docker Compose zijn:
+enkele voordelen van **Docker Compose** zijn:
 * vereenvoudigde controle
 * efficiënte samenwerking
 * snelle applicatieontwikkeling
