@@ -14,9 +14,9 @@
 
 ## **1.2 Historie van Docker**
 
-Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door Kamel Founadi, Solomon Hykes en Sebastien Pahl.
+Docker's geschiedenis begint in 2010 met dotCloud, een bedrijf opgericht door **Kamel Founadi**, **Solomon Hykes** en **Sebastien Pahl**.
 
-**De eerste stappen:**
+### **De eerste stappen:**
 
 2010 -> dotCloud inc wordt opgericht, met als doel een Platform as a Service te ontwikkelen.
 
