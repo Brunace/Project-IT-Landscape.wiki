@@ -79,7 +79,7 @@ Hier zie je een Dockerfile dat ik gemaakt heb (FROM alpine gebruikt een Linux al
 Wanneer ik dit uitvoer zegt het 'Hello world'
 ![](https://raw.githubusercontent.com/Brunace/Project-IT-Landscape/refs/heads/main/Wiki_images/Schermafbeelding%202025-05-30%20230755.png)
 
-# **4. Docker Compose**
+# **5. Docker Compose**
 
 **Docker Compose** is een tool voor het definiëren en uitvoeren van multi-containerapplicaties. Compose vereenvoudigt de controle over heel uw applicatiestack wat ervoor zorgt dat je het makkelijker kan beheren.
 
