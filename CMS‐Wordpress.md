@@ -21,7 +21,7 @@ Hier zijn enkele grote websites die gebruik hebben gemaakt van Wordpress:
 * Microsoft News
 * ....
 
-#2. Hoe Wordpress opstarten met Docker?
+#**2. Hoe Wordpress opstarten met Docker?**
 Eerst maak je een nieuwe map aan met een docker-compose.yml bestand (zie docker wiki pagina) en daar zet je deze code in:
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20235719.png)
 
@@ -31,7 +31,7 @@ Daarna voer je deze command uit in je terminal die je opent uit de map:
 
 
 
-#3. Hoe maak je een Wordpress website?
+#**3. Hoe maak je een Wordpress website?**
 
 Als eerste moet je kiezen wel patroon je wilt in dit geval heb ik gekozen voor een blog. Daarna kan je links zelf elementen kiezen die je op je site wil hebben 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20234455.png)
