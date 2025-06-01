@@ -34,25 +34,8 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 # Beheer
 **Basisbeheeracties**
 
-Een backup maken kan je doen met deze code 
-`# docker-compose-backup.yml
-services:
-  mongodb:
-    # ... existing configuration ...
-
-  mongodb-backup:
-    image: mongo:6.0
-    volumes:
-      - ./backups:/backups
-    entrypoint: ["/bin/bash", "-c"]
-    command:
-      - |
-        while true; do
-          mongodump --uri="mongodb://admin:password@mongodb:27017" --out="/backups/$(date +%Y%m%d)"
-          sleep 86400
-        done
-    depends_on:
-      - mongodb`
+Een backup is mogelijk met dit commando /backup/"naam van bestand"/*.bson
+en daarmee zou je een backup moeten kunnen maken.
 
 
 **Docker Volumes**
