@@ -54,3 +54,15 @@ In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van
 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014451.png)
 
+
+# Bronnen
+
+* https://docs.docker.com/get-started/workshop/02_our_app/
+* https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages
+* https://www.elasticweb.nl/kennisbank/continuous-integration-en-continuous-delivery-verder-uitgelegd
+* https://workingtalent.nl/continuous-integration-continuous-deployment
+
+* https://www.youtube.com/watch?v=euEkYEFCrI8
+
+
+
