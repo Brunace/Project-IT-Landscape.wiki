@@ -7,4 +7,4 @@ CI/CD staat voor _Continuous Integration en Continues Delivery_. Dit is een bena
 3. betere samenwerking in teams
 4. betere softwarekwaliteit
 
-# **2. Hoe een pipeline opstarten?  ** 
+# **2. Hoe een pipeline opstarten?** 
