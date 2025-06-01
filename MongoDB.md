@@ -21,6 +21,46 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 
 **Nu heb je een MongoDB database opgestart in een docker container**
 
+## Hier zijn een aantal Docker commandos voor het beheren van de MongoDB container:
+1. Dit commando `docker exec -it bash` geef je toegang tot de shell van de docker 
+   ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20193415.png)
+ 
+2.`Docker ps` voor de actieve containers te zien (zie stap 4 installatie)
+
+3.`Docker stop mongodb` dit stopt de container
+
+4.`Docker start mongodb` dit start de container
+
+# Beheer
+**Basisbeheeracties**
+
+Een backup maken kan je doen met deze code 
+`# docker-compose-backup.yml
+services:
+  mongodb:
+    # ... existing configuration ...
+
+  mongodb-backup:
+    image: mongo:6.0
+    volumes:
+      - ./backups:/backups
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        while true; do
+          mongodump --uri="mongodb://admin:password@mongodb:27017" --out="/backups/$(date +%Y%m%d)"
+          sleep 86400
+        done
+    depends_on:
+      - mongodb`
+
+
+**Docker Volumes**
+Volumes kunnen gebruikt worden wanneer gegevens die gegenereerd en gebruikt worden door de docker container persistent gemaakt moeten worden. Volumes zijn eenvoudiger om te back-uppen of migreren en kunnen veiliger worden gedeeld naar andere containers. Persistente volumes zijn onafhankelijk van pods en slaat data permanent op, wat ze dus heel handig maakt.
+   
+
+
+
 
 
 
