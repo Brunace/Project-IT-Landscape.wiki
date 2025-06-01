@@ -42,7 +42,7 @@ In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van
 
 
 
-**Vervolgens voer je deze commands uit in de git bash van deze map:**
+**Vervolgens doe je `npm instal` in de terminal van de package.json en daarna voer je deze commands uit in de git bash van deze map:**
 
 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20013519.png)
