@@ -1,13 +1,13 @@
 # **MongoDB**
-MongoDB is een documentgeoriënteerd databaseprogramma. De sourcecode is beschikbaar en valt onder de NoSql-Databases. MongoDB is ontworpen om grote hoeveelheden gegevens op te slaan.
-Ook ondesteunt het vele programmeertalen zoals C, C++, C#, Java, Python, ...
+MongoDB is een documentgeoriënteerde databaseprogramma. De sourcecode is beschikbaar en valt onder de NoSQL-Databases. MongoDB is ontworpen om grote hoeveelheden gegevens op te slaan.
+Ook ondersteunt het vele programmeertalen zoals C, C++, C#, Java, Python, ...
 
-Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebruik maakt van NoSQL Databases omdat het meer vrijheid, snelheid, flexibiliteit en makkelijke uitbreidbaarheid aanbiedt. NoSQL past zowel schemas als querys aan gegevensvereisten. Opgeslagen gegevens kunnen eenvoudgier herhaaldelijke verbeteringen aanbrengen. In de praktijk wordt MongoDB gebruikt voor web, cloud en mobile applicaties met grote hoeveelheden data.
+Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebruik maakt van NoSQL-Databases omdat het meer vrijheid, snelheid, flexibiliteit en gemakkelijke uitbreidbaarheid aanbiedt. NoSQL past zowel schemas als querys aan gegevensvereisten. Opgeslagen gegevens kunnen eenvoudiger herhaaldelijke verbeteringen aanbrengen. In de praktijk wordt MongoDB gebruikt voor web, cloud en mobile applicaties met grote hoeveelheden data.
 
 
 # **MongoDB Installatie**
  
-**Stap 1: lopen je terminal en maak een map aan dit kan met het commando `mkdir "naam van je map"`.**
+**Stap 1: open je terminal en maak een map aan dit kan met het commando `mkdir "naam van je map"`.**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20192829.png)
 
 **Stap 2: navigeer naar de map die je net hebt aangemaakt `cd "naam van je map"`**
@@ -34,8 +34,12 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 # Beheer
 **Basisbeheeracties**
 
-Een backup is mogelijk met dit commando /backup/"naam van bestand"/*.bson
-en daarmee zou je een backup moeten kunnen maken.
+Dingen toevoegen aan de database zoals bijvoorbeeld een user:
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20193519.png)
+
+of het verwijderen van een user:
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20193738.png)
+
 
 
 **Docker Volumes**
