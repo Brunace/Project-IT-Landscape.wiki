@@ -1,11 +1,11 @@
-# **MongoDB**
+# **1. MongoDB**
 MongoDB is een documentgeoriënteerde databaseprogramma. De sourcecode is beschikbaar en valt onder de NoSQL-Databases. MongoDB is ontworpen om grote hoeveelheden gegevens op te slaan.
 Ook ondersteunt het vele programmeertalen zoals C, C++, C#, Java, Python, ...
 
 Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebruik maakt van NoSQL-Databases omdat het meer vrijheid, snelheid, flexibiliteit en gemakkelijke uitbreidbaarheid aanbiedt. NoSQL past zowel schemas als querys aan gegevensvereisten. Opgeslagen gegevens kunnen eenvoudiger herhaaldelijke verbeteringen aanbrengen. In de praktijk wordt MongoDB gebruikt voor web, cloud en mobile applicaties met grote hoeveelheden data.
 
 
-# **MongoDB Installatie**
+# **2. MongoDB Installatie**
  
 **Stap 1: open je terminal en maak een map aan dit kan met het commando `mkdir "naam van je map"`.**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20192829.png)
@@ -31,7 +31,7 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 
 4.`Docker start mongodb` dit start de container
 
-# Beheer
+# **4. Beheer**
 **Basisbeheeracties**
 
 Dingen toevoegen aan de database zoals bijvoorbeeld een user:
@@ -46,6 +46,17 @@ of het verwijderen van een user:
 
 Volumes kunnen gebruikt worden wanneer gegevens die gegenereerd en gebruikt worden door de docker container persistent gemaakt moeten worden. Volumes zijn eenvoudiger om te back-uppen of migreren en kunnen veiliger worden gedeeld naar andere containers. Persistente volumes zijn onafhankelijk van pods en slaat data permanent op, wat ze dus heel handig maakt.
    
+
+
+# Bronnen
+* https://www.youtube.com/watch?v=uklyCSKQ1Po
+
+* https://azure.microsoft.com/nl-nl/resources/cloud-computing-dictionary/what-is-nosql-database#:~:text=De%20voordelen%20van%20NoSQL%2Ddatabases,cloud%20voor%20bestaande%20NoSQL%2Dworkloads.
+
+* https://www.ovhcloud.com/nl/learn/what-is-mongodb/#:~:text=MongoDB%20is%20een%20documentgeori%C3%ABnteerd%20databaseprogramma,horizontale%20schaalbaarheid%20met%20ingebouwde%20sharding.
+
+* https://docs.docker.com/engine/storage/volumes/#backup-restore-or-migrate-data-volumes 
+
 
 
 
