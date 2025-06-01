@@ -1,5 +1,5 @@
 # **1. Wat is CI/CD?**
-CI/CD staat voor _Continuous Integration en Continues Delivery_. Dit is een benaming voor een manier van werken in software teams. De afhandeling van codewijzigingen wordt gedaan door geautomatiseerde stappen
+CI/CD staat voor _Continuous Integration en Continuous Delivery_. Dit is een benaming voor een manier van werken in software teams. De afhandeling van codewijzigingen wordt gedaan door geautomatiseerde stappen
 
 **Hier zijn enkele voordelen van CI/CD:**
 1. snellere ontwikkelingscycli -> automatische implementatie = meer updates/nieuwe functies
@@ -9,7 +9,7 @@ CI/CD staat voor _Continuous Integration en Continues Delivery_. Dit is een bena
 
 # **2. Hoe een pipeline opstarten?** 
 
-**Eerst ga je settings.**
+**Eerst ga je naar settings.**
 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014103.png)
 Daarna ga je naar 'Secrets and variabels' > 'Actions'
@@ -17,7 +17,7 @@ Daarna ga je naar 'Secrets and variabels' > 'Actions'
 
 
 
-**Wanneer je dat gedaan hebt moet je deze 2 bestanden aanmaken.**
+**Wanneer je dat gedaan hebt, moet je deze 2 bestanden aanmaken.**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014415.png)
 In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van waar je je user terug kan vinden.
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/docker%20user.png)
@@ -42,7 +42,7 @@ In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van
 
 
 
-**Vervolgens doe je `npm instal` in de terminal van de package.json en daarna voer je deze commands uit in de git bash van deze map:**
+**Vervolgens doe je `npm install` in de terminal van de package.json en daarna voer je deze commands uit in de git bash van deze map:**
 
 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20013519.png)
