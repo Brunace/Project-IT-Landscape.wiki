@@ -12,14 +12,14 @@ CI/CD staat voor _Continuous Integration en Continuous Delivery_. Dit is een ben
 **Eerst ga je naar settings.**
 
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014103.png)
-Daarna ga je naar 'Secrets and variabels' > 'Actions'
+**Daarna ga je naar 'Secrets and variabels' > 'Actions'**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014345.png)
 
 
 
 **Wanneer je dat gedaan hebt, moet je deze 2 bestanden aanmaken.**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014415.png)
-In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van waar je je user terug kan vinden.
+**In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van waar je je user terug kan vinden.**
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/docker%20user.png)
 
 
