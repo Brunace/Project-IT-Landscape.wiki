@@ -25,6 +25,8 @@ In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van
 
 
 **Wanneer je dat gedaan hebt maak je een bestand en clone je hier je git in. Daarna open je dit bestand in VS Code. en maak je een build.yml bestand aan en een package.json**
+
+
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014856.png)
 
 
@@ -41,10 +43,14 @@ In deze bestanden zet je je user en wachtwoord van Docker, zie de afbeelding van
 
 
 **Vervolgens voer je deze commands uit in de git bash van deze map:**
+
+
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20013519.png)
 
 
 
 **Ten laatste kan je naar je actions gaan in je repository en wanneer het vinkje groen is heb je een werkende CI/CD Pipeline gelegd (Ik had 2 rode testen wegens vergeten van wachtwoord)**
+
+
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20014451.png)
 
