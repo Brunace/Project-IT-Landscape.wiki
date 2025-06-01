@@ -1,3 +1,4 @@
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/output%20(2).jpg)
 # **1. MongoDB**
 MongoDB is een documentgeoriënteerde databaseprogramma. De sourcecode is beschikbaar en valt onder de NoSQL-Databases. MongoDB is ontworpen om grote hoeveelheden gegevens op te slaan.
 Ook ondersteunt het vele programmeertalen zoals C, C++, C#, Java, Python, ...
