@@ -97,6 +97,18 @@ met dit yml bestand start Docker een webserver (Nginx in dit geval) die de websi
 ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-05-31%20000759.png)
 
 
+# Bronnen
+* https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/
+
+* https://medium.com/@fred.j/docker-in-depth-first-part-history-499682db0c12
+
+* https://en-m-wikipedia-org.translate.goog/wiki/Docker_(software)?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=sge#:~:text=or%20re%2Dcreated.-,History,in%20Founder's%20Den%20first%20cohort.
+
+* https://oneclick-cloud.com/en/blog/trends/docker/
+
+* https://spacelift.io/blog/dockerfile
+
+* https://docs.docker.com/compose/
 
 
 
