@@ -1,3 +1,4 @@
+![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/output%20(1).jpg)
 # **1. Wordpress**
 Ik heb gekozen voor Wordpress als CMS omdat deze mij het gebruiksvriendelijkste leek van de opties en de andere leken mij iets technischer. En aangezien dit de eerste keer is dat ik hiermee werk, dit wel een rol speelt.
 
