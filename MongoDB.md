@@ -21,7 +21,7 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 
 **Nu heb je een MongoDB database opgestart in een docker container**
 
-## Hier zijn een aantal Docker commandos voor het beheren van de MongoDB container:
+**Hier zijn een aantal Docker commandos voor het beheren van de MongoDB container:**
 1. Dit commando `docker exec -it bash` geef je toegang tot de shell van de docker 
    ![](https://github.com/Brunace/Project-IT-Landscape/blob/main/Wiki_images/Schermafbeelding%202025-06-01%20193415.png)
  
@@ -31,7 +31,7 @@ Het is enorm voordelig voor IT-professionals en ontwikkelaars dat MongoDB gebrui
 
 4.`Docker start mongodb` dit start de container
 
-# **4. Beheer**
+# **3. Beheer**
 **Basisbeheeracties**
 
 Dingen toevoegen aan de database zoals bijvoorbeeld een user:
@@ -42,7 +42,7 @@ of het verwijderen van een user:
 
 
 
-**Docker Volumes**
+# **4. Docker Volumes**
 
 Volumes kunnen gebruikt worden wanneer gegevens die gegenereerd en gebruikt worden door de docker container persistent gemaakt moeten worden. Volumes zijn eenvoudiger om te back-uppen of migreren en kunnen veiliger worden gedeeld naar andere containers. Persistente volumes zijn onafhankelijk van pods en slaat data permanent op, wat ze dus heel handig maakt.
    
